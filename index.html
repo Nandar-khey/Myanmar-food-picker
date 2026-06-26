@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Myanmar Food Picker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-pattern" aria-hidden="true"></div>
+
+  <main class="container">
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button type="button" class="lang-btn active" data-lang="en" id="lang-en">EN</button>
+      <button type="button" class="lang-btn" data-lang="my" id="lang-my">မြန်မာ</button>
+    </div>
+
+    <header class="app-header">
+      <div class="header-badge" aria-hidden="true">🌸</div>
+      <h1>
+        <span class="title-icon" aria-hidden="true">🍜</span>
+        <span id="app-title">Myanmar Food Picker</span>
+      </h1>
+      <p class="subtitle" id="app-subtitle">Pick your mood — get 3 tasty Myanmar food ideas!</p>
+    </header>
+
+    <section class="mood-section card-surface">
+      <label for="mood-select" class="section-label">
+        <span class="label-icon" aria-hidden="true">✨</span>
+        <span id="mood-label">How do you feel today?</span>
+      </label>
+      <div class="select-wrapper">
+        <select id="mood-select">
+          <option value="">— Choose a mood —</option>
+          <option value="happy">😊 Happy</option>
+          <option value="tired">😴 Tired</option>
+          <option value="rainy">🌧️ Rainy Day</option>
+          <option value="hungry">🤤 Very Hungry</option>
+          <option value="snack">🍿 Want Snack</option>
+        </select>
+      </div>
+    </section>
+
+    <button id="recommend-btn" class="btn btn-primary" type="button">
+      <span class="btn-text" id="recommend-btn-text">Recommend Food</span>
+      <span class="btn-icon" aria-hidden="true">→</span>
+    </button>
+
+    <section id="results-section" class="results-section hidden" aria-live="polite">
+      <div class="results-header">
+        <div class="results-decor" aria-hidden="true">
+          <span>🪷</span>
+          <span>🌿</span>
+          <span>🪷</span>
+        </div>
+        <h2 class="results-title" id="results-title">Your food picks</h2>
+        <p class="results-subtitle" id="results-subtitle">3 tasty ideas for your mood!</p>
+      </div>
+      <div id="food-cards" class="food-cards"></div>
+      <button id="pick-again-btn" class="btn btn-secondary" type="button">
+        <span class="btn-text" id="pick-again-btn-text">Pick Again</span>
+        <span class="btn-icon" aria-hidden="true">↺</span>
+      </button>
+    </section>
+
+    <footer class="app-footer">
+      <p id="app-footer">Made with love for Myanmar food lovers 🇲🇲</p>
+    </footer>
+  </main>
+
+  <script src="script.js" charset="UTF-8"></script>
+</body>
+</html>

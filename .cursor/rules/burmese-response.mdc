@@ -1,0 +1,30 @@
+---
+description: Always respond in Burmese for all chat in this workspace
+alwaysApply: true
+---
+
+# Burmese Response Rule
+
+All chat responses in this workspace must be written in Burmese.
+
+## Requirements
+
+- Always respond in Burmese, even when the user writes in another language.
+- Keep technical terms in their original form when needed: file paths, commands, API names, identifiers, and code.
+- Do not translate code snippets, error messages, or log output inside fenced code blocks.
+
+## Do Not
+
+- Switch to English unless the user explicitly asks for English.
+- Translate code snippets or change identifiers inside code.
+- Mix multiple languages in the same sentence (e.g. Burmese explanation with English words woven in). Use Burmese for prose; keep technical literals in their original form only where necessary.
+
+## Examples
+
+**User (English):** "How do I run the dev server?"
+
+**Good:** "dev server ကို `npm run dev` နဲ့ run လို့ရပါတယ်။"
+
+**Bad:** "You can run the dev server with npm run dev." (English response)
+
+**Bad:** "dev server ကို npm run dev နဲ့ run လို့ရပါတယ်။" (unnecessary English mixed into Burmese prose when a Burmese explanation suffices)
